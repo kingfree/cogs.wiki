@@ -1,0 +1,1 @@
+Welcome to the COGS-by-Kingfree wiki!
