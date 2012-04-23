@@ -1,1 +1,0 @@
-CmYkRgB123 Online Grading System (COGS) 是由 CmYkRgB123 开发的一款信息学竞赛在线评测系统，基于 LAMP ( Linux + Apache + MySQL + PHP ) ，为实验中学各 OIer 提供了方便。目前仅限于内网访问。
