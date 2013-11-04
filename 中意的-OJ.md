@@ -1,1 +1,1 @@
-一个近乎完美的 OJ ：https://www.smartoj.com/，可惜是基于 Windows 的
+一个基于 Windows 的近乎完美的 OJ ，基本上实现了我当年的设想 ：https://www.smartoj.com/
